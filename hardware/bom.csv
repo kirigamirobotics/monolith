@@ -1,0 +1,19 @@
+qty,part,price_usd,price_basis,link
+8,"Waveshare ST3215 servo, 12 V",$135.92,$16.99 each,https://www.waveshare.com/st3215-servo.htm?sku=33014
+2,Waveshare ST3215-HS,$43.98,$21.99 each,https://www.waveshare.com/product/robotics/motors-servos/st3215-hs-servo-motor.htm
+2,Waveshare SC09 for the hands,$17.98,$8.99 each,https://www.waveshare.com/product/robotics/motors-servos/sc09-servo.htm
+2,Pololu D36V6F6 6 V regulator,$13.90,$6.95 each,https://pololu.com/product/3793
+1,Waveshare Bus Servo Adapter (A),$4.99,listed,https://www.waveshare.com/product/robotics/drivers-sensors/drivers/bus-servo-adapter-a.htm
+1,"Seeed XIAO ESP32-S3, 21 x 17.8 mm",$10,estimate,https://thepihut.com/products/seeed-studio-xiao-esp32s3
+1,"Adafruit BNO085 motion sensor, no. 4754, 25.6 x 22.7 mm",$29.50,listed,https://www.adafruit.com/products/4754
+1,"Pololu D36V6F5 5 V regulator, 0.4 x 0.5 inch",$6.95,listed,https://www.pololu.com/product/3792
+2,"Nexus Robot 14108 omni wheel, 48 mm, 39 g, 2 kg rating",$16.12,$8.06 each,https://www.robotshop.com/products/48mm-omniwheel-compatible-servos-lego-mindstorms-nxt
+1,"Zeee 3S 2200 mAh shorty LiPo, 2-pack 75 x 34 x 26.5 mm",$58,"£43.99, converted roughly",https://www.ypc.co.uk/product/zeee-3s-lipo-battery-2200mah-11-1v-50c-shorty-battery-with-xt60-plug-2-pack/
+1,LiPo balance charger and fire-safe bag,$25,estimate,
+1,"Schottky diode 1N5817, 1 A, with heat-shrink tube",$1,estimate,
+1,"Fuse holder: Littelfuse 0FHM0003ZXJC-F10 with its 10 A fuse. Rocker switch: E-Switch RA1113112R or any for a 19.4 x 13 mm cut-out (file the opening a little if it is tight). XT60, wire, 33 mm prototype board, six 5264 3-pin sockets",$18,estimate,https://littelfuse.com/products/fuse-blocks-fuseholders-and-fuse-accessories/automotive-and-commercial-vehicle-fuse-holders/mini-fhm/0fhm0003zxjc-f10.aspx https://www.digikey.com/en/products/detail/e-switch/RA1113112R/3778055
+1,"Screws and inserts: 172 screws, 50 M3 heat-set inserts, 2 M4 lock nuts, M2 washers. Full list in section 8 and `../hardware/screws.csv`",$15,estimate,
+1,"Double-sided foam tape 1 mm thick, small cable ties",$3,estimate,
+1,"PLA: about 330 g gunmetal, 360 g graphite, 225 g black, a little amber. TPU 95A: 65 g",$27,estimate,
+2,"220 µF capacitor, 10 V or more, one beside each 6 V regulator",,not priced,
+1,"Pack of 900 mm 5264 servo leads for the two wheel cables, see section 5",,not priced,
